@@ -127,8 +127,6 @@ Collaborative Consulting / CGI, CSC / DXC, Premier, Wells Fargo and First Data, 
 ## 💻 Hands-on code
 
 - [**design-patterns**](https://github.com/salinip/design-patterns): 22 Gang of Four design patterns in Java (creational, structural and behavioral), each in its own folder
-- [**pal-tracker**](https://github.com/salinip/pal-tracker): a Spring Boot REST service with Gradle, Flyway database migrations and a CI workflow
-- [**pal-tracker-distributed**](https://github.com/salinip/pal-traker-distributed-bkp): the same app split into microservices (allocations, backlog, registration and timesheets) behind a Eureka discovery server
 
 ## 🎓 Certifications and education
 
