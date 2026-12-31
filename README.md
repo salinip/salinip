@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.linkedin.com/in/salinipanchumarthi"><img src="assets/header.png" width="100%" alt="Salini Panchumarthi, Enterprise and Solution Architect and Technical Lead. Over twenty years designing systems for finance and healthcare."/></a>
+  <a href="https://www.linkedin.com/in/salinipanchumarthi"><img src="assets/header.jpg" width="100%" alt="Salini Panchumarthi, Enterprise and Solution Architect and Technical Lead. Over twenty years designing systems for finance and healthcare."/></a>
 </p>
 
 <p align="center">
